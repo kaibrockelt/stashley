@@ -8,11 +8,11 @@
     "e2e": "playwright test"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.1",
     "@stashley/demo": "workspace:*",
     "@stashley/shared": "workspace:*",
-    "@types/node": "26.6.6",
-    "mysql2": "3.24.6"
+    "@types/node": "26.6.11",
+    "mysql2": "3.26.0"
   }
 }
