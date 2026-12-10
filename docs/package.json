@@ -10,7 +10,7 @@
     "build": "pnpm reference && vitepress build"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "vitepress": "1.6.4"
   }
 }
